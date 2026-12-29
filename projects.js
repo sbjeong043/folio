@@ -1,4 +1,4 @@
-/* Portfolio content audited against user-provided 2019/2023/2026 sources. */
+/* Portfolio content audited against user-provided sources and project references. */
 const projects = [
   {
     "id": "neo",
@@ -149,7 +149,9 @@ const projects = [
         "기능 확장",
         "My Routines · Driving Experience · AI Companion"
       ]
-    ]
+    ],
+    "presentation": "kanavi-shift",
+    "reference": "https://kanaviauto1.creatorlink.net/Reference-Project/view/5735385"
   },
   {
     "id": "routine",
