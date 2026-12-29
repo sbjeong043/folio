@@ -1,6 +1,6 @@
 # Subin Jeong Portfolio
 
-라이트 모드 반응형 UX/UI 포트폴리오. 빌드 의존성 없는 HTML/CSS/JavaScript 정적 사이트입니다.
+Pretendard·블루톤 라이트 모드 반응형 UX/UI 포트폴리오. 빌드 의존성 없는 HTML/CSS/JavaScript 정적 사이트입니다.
 
 ## 실행
 
@@ -15,7 +15,9 @@
 - Figma 시안: 지정 파일의 `포트폴리오 사이트` 페이지에 Desktop, Mobile, My Routines 상세 구성
 - 2023 Figma 원본에서 BHMC, BiGBOX PoC, AvtoVAZ·마힌드라 제안 컨셉을 추가 수록
 - 드라이빙 특허: 최신 등록번호와 사양 원문 확인 필요. 원본은 출원 후 결과 대기로 기재
-- 마힌드라·NAMI 양산: 화면 및 개인 기여 범위 보완 필요. 마힌드라 제안 컨셉은 별도 프로젝트
+- 마힌드라 양산: 공급사 공개 제품 사진·홈·Adventure·Reverse Assist 화면과 사양 수록. 차종·연식·상세 기여도는 출처 범위 밖이므로 특정하지 않음
+- NAMI 양산: 2024 공개 AURUS Senat 실내·클러스터의 제품 레퍼런스 사진 수록. 사진 출처는 NAMI / Авторевю. 개인 담당 버전·연도로 대체하지 않음
+- 이미지 출처와 자료 범위: `assets/sources.json`
 - 2019 작업은 대표 3개 수록. 나머지 그래픽·브랜딩 작업 추가 가능
 - 최신 회사 재직 상태는 원본의 시점과 다를 수 있어 About에 현재 재직 단정 생략
 

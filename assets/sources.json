@@ -1,0 +1,21 @@
+{
+  "mahindra": {
+    "page": "https://kanaviauto1.creatorlink.net/Reference-Project/view/3673565",
+    "publisher": "카네비 오토모티브",
+    "title": "Mahindra & Mahindra — Display Audio",
+    "scope": "공개 제품 레퍼런스. 차종·연식·개인 담당 GUI 버전은 이 출처만으로 확정하지 않음.",
+    "images": ["mahindra-production.webp", "mahindra-home.webp", "mahindra-adventure.webp", "mahindra-reverse.webp"]
+  },
+  "nami": {
+    "officialPages": ["https://senat.nami.ru/index.html", "https://senat.nami.ru/about/index.html"],
+    "photoPage": "https://autoreview.ru/news/obnovlennyy-aurus-senat-sedan-i-limuzin",
+    "publisher": "Авторевю",
+    "photoCredit": "NAMI / НАМИ",
+    "publicationDate": "2024-05-07",
+    "scope": "AURUS Senat 2024 공개 실차 사진. 개인 수행 버전·연도·기여도 확정자료가 아닌 제품 맥락용 레퍼런스.",
+    "images": ["nami-production.webp", "nami-cluster.webp", "nami-cluster-sport.webp"],
+    "galleryFiles": ["aurus-senat-05.jpg", "aurus-senat-07.jpg", "aurus-senat-08.jpg"],
+    "selectionNote": "원문 슬라이더에서 05는 обновленный салон(신형 실내), 06은 дореформенный салон(변경 전 실내)로 구분. 06은 사용하지 않음."
+  },
+  "accessedOn": "2026-12-29"
+}
