@@ -5,3 +5,4 @@
 
 
 .filters .active{background:var(--accent);border-color:var(--accent)}.source-link{color:var(--accent)}
+.detail-heading h1:focus{outline:none}
