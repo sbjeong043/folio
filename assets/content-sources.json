@@ -1,0 +1,166 @@
+[
+  {
+    "id": "neo",
+    "title": "NEO",
+    "sources": [
+      "2026:1265:41546",
+      "2026:1268:41588"
+    ],
+    "sections": 3,
+    "images": 2
+  },
+  {
+    "id": "shift",
+    "title": "Shift+",
+    "sources": [
+      "2026:527:13553–527:15183"
+    ],
+    "sections": 7,
+    "images": 9
+  },
+  {
+    "id": "routine",
+    "title": "My Routines",
+    "sources": [
+      "2026:1271:13177"
+    ],
+    "sections": 3,
+    "images": 3
+  },
+  {
+    "id": "driving",
+    "title": "Driving Experience",
+    "sources": [
+      "2026:527:14605",
+      "2026:527:15133"
+    ],
+    "sections": 4,
+    "images": 5
+  },
+  {
+    "id": "ai",
+    "title": "AI Companion",
+    "sources": [
+      "2026:1069:13103"
+    ],
+    "sections": 3,
+    "images": 2
+  },
+  {
+    "id": "cluster",
+    "title": "Shift+ Cluster",
+    "sources": [
+      "2026:527:12873–527:15377"
+    ],
+    "sections": 5,
+    "images": 7
+  },
+  {
+    "id": "react",
+    "title": "React",
+    "sources": [
+      "2026:527:12910–527:15185",
+      "2023:1301:51944–1301:52160",
+      "User confirmed 2023.10–2024.03"
+    ],
+    "sections": 6,
+    "images": 5
+  },
+  {
+    "id": "cradle",
+    "title": "Smart Cradle",
+    "sources": [
+      "2026:527:13007–527:13048",
+      "2023:1301:52105–1301:52149"
+    ],
+    "sections": 3,
+    "images": 5
+  },
+  {
+    "id": "bigbox",
+    "title": "BiGBOX Car Wash",
+    "sources": [
+      "2023:1301:51708"
+    ],
+    "sections": 3,
+    "images": 2
+  },
+  {
+    "id": "avtovaz",
+    "title": "AvtoVAZ Cluster",
+    "sources": [
+      "2023:1301:51453–1301:51476",
+      "2023:1301:51357–1301:51365"
+    ],
+    "sections": 3,
+    "images": 2
+  },
+  {
+    "id": "mahindra-concept",
+    "title": "Mahindra Wide IVI",
+    "sources": [
+      "2023:1301:51317",
+      "2023:1301:51575–1301:51672"
+    ],
+    "sections": 3,
+    "images": 3
+  },
+  {
+    "id": "bhmc",
+    "title": "Beijing Hyundai · Kia",
+    "sources": [
+      "2023:1301:51406",
+      "2023:1301:51679",
+      "Supplier public product reference"
+    ],
+    "sections": 3,
+    "images": 2
+  },
+  {
+    "id": "mahindra",
+    "title": "Mahindra",
+    "sources": [
+      "Supplier public product reference",
+      "User-approved About production design-system contribution"
+    ],
+    "sections": 3,
+    "images": 4
+  },
+  {
+    "id": "nami",
+    "title": "NAMI",
+    "sources": [
+      "User-confirmed design review / specification management",
+      "NAMI photos via Autoreview 2024-05-07"
+    ],
+    "sections": 3,
+    "images": 3
+  },
+  {
+    "id": "kiosk",
+    "title": "함께 주문하는 키오스크",
+    "sources": [
+      "2019 PDF pages 1–5"
+    ],
+    "sections": 4,
+    "images": 7
+  },
+  {
+    "id": "petchew",
+    "title": "PETCHEW",
+    "sources": [
+      "2019 PDF pages 6–7"
+    ],
+    "sections": 3,
+    "images": 5
+  },
+  {
+    "id": "honeybomb",
+    "title": "Honey Bomb",
+    "sources": [
+      "2019 PDF pages 18–20"
+    ],
+    "sections": 2,
+    "images": 6
+  }
+]
