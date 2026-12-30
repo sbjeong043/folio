@@ -71,3 +71,6 @@ header{height:71px;margin:0;padding:0 max(32px,calc((100% - 1280px)/2));position
 
 /* Follow the current Figma About: portrait hidden; original asset retained. */
 .portrait-card{display:none}.about-hero{min-height:210px}.about-hero .about-lead{flex:0 1 680px}@media(max-width:700px){.about-hero{min-height:0}.about-hero .about-lead{flex:auto}}
+
+@media(min-width:701px){.brand-card{background:#fff;border:1px solid var(--line);border-radius:8px}.about-block.mobile-only{display:none}}
+@media(max-width:700px){.desktop-only{display:none!important}}
