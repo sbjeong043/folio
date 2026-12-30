@@ -1,3 +1,4 @@
+/* Portfolio content: source-audited 2019/2023/2026 projects. */
 const projects = [
   {
     "id": "neo",
@@ -9,48 +10,152 @@ const projects = [
     "role": "리서치 · 디자인 · 프로토타이핑 100%",
     "period": "리서치 1주 / 컨셉 2–3주 / 상세·구현 10일",
     "desc": "컨셉을 보는 것에서, 직접 경험하는 것으로.",
-    "body": "저가형 차량을 대상으로 대표 화면과 조작 가능한 통합 디스플레이 프로토타입을 제작한 데모 프로젝트입니다. 해외 고객사에게 차량 경험을 직접 시연하기 위해, 화면 디자인과 3D 차량의 상태 변화를 HTML 프로토타입으로 연결했습니다.",
+    "body": "저가형 차량을 대상으로 회사에 없던 통합형 디자인 데모를 구축했습니다. 클러스터와 IVI를 하나의 경험으로 연결하고, 홈 화면부터 주행 UI와 하드웨어 동작 사양까지 구체화해 해외 고객사에게 시연할 수 있는 HTML 프로토타입으로 제작했습니다.",
     "sections": [
       [
-        "리서치에서 동작하는 데모까지",
-        "시장·경쟁 제품 벤치마킹에 1주, 대표 화면의 컨셉 설계와 피드백 반영에 2–3주, 상세 화면과 HTML/API 구현에 10일을 배정했습니다. 리서치·디자인·프로토타이핑을 모두 담당했습니다.",
+        "왜 NEO인가",
+        "새로움에서 출발한 통합 디스플레이 컨셉입니다. 클러스터와 IVI를 하나의 경험으로 설계하고, 레이아웃·컬러 테마·바로가기를 운전자 중심으로 구성했습니다. 3D 화면으로 구현 가능성을 보여주며, 적용 범위는 차량과 목표 사양에 맞춰 조정하는 제안입니다.",
         null,
         null
       ],
       [
-        "홈과 차량 상태를 한 화면에서",
-        "지도·주행 정보·차량 이미지와 주요 기능을 통합 화면에 구성했습니다. 개별 화면을 보여주는 것에 그치지 않고 사용자의 입력이 상태 변화로 이어지도록 시연 흐름을 정의했습니다.",
+        "하나의 경험으로 연결하는 다섯 가지 기능",
+        "제안 컨셉은 ① 도어·창문·램프·ADAS의 3D 차량 상태 ② 운전자 프로필·홈 모드·색상·아이콘 개인화 ③ 블루투스 연결 ④ USB·블루투스 오디오·라디오 미디어 ⑤ 4방향 서라운드 뷰와 후방 가이드로 구성했습니다.",
+        null,
+        null
+      ],
+      [
+        "네 영역으로 정리한 화면 구조",
+        "상태 표시 영역은 RPM·기어·주행 가능 거리를, 계기판은 속도·3D 차량·주행 기록을 담습니다. 콘텐츠 영역에는 내비게이션·엔터테인먼트·설정을, 하단 바에는 홈·공조·앱·음량을 배치했습니다.",
+        [
+          "neo/layout",
+          "neo/interior-screen"
+        ],
+        null
+      ],
+      [
+        "주행 정보와 홈 화면 모드",
+        "핵심 주행 정보는 왼쪽에 모아 읽기 쉽게 구성했습니다. 주행 중 내비게이션과 휴식 중 배경화면처럼 상황에 맞는 홈 화면 모드를 제안했습니다.",
+        [
+          "neo/driving",
+          "neo/home"
+        ],
+        null
+      ],
+      [
+        "운전자에 맞춘 좌우 전환",
+        "계기판과 콘텐츠의 좌우를 바꿔 운전자에게 편한 배치를 선택하는 컨셉입니다. 화면 사이의 핸들을 끌어 영역을 전환하도록 설계했습니다.",
+        "neo/left-right",
+        null
+      ],
+      [
+        "차량의 색을 담는 컬러 테마",
+        "차량 색상과 취향에 맞춰 컬러 테마를 바꾸는 개인화 설정입니다. 테마 선택 화면과 적용 결과를 함께 구성했습니다.",
+        [
+          "neo/settings",
+          "neo/theme-red"
+        ],
+        null
+      ],
+      [
+        "기본·파스텔·다크, 세 가지 앱 아이콘",
+        "같은 기능을 서로 다른 시각적 분위기로 표현했습니다. 기본·파스텔·다크 스타일 각각 8개의 아이콘을 제작했습니다.",
+        null,
+        null
+      ],
+      [
+        "나만의 바로가기",
+        "하단 바를 편집해 자주 쓰는 앱에 바로 접근하는 기능을 제안했습니다. 운전자의 사용 패턴에 따라 화면 구성을 조정할 수 있습니다.",
+        "neo/shortcut",
+        null
+      ],
+      [
+        "서라운드 뷰와 주차 화면",
+        "차량의 주변 4방향 화면과 후방 가이드를 확인하는 주차 화면을 구성했습니다. 화면 이미지는 제안 컨셉이며 실차 카메라 연동 완료를 의미하지 않습니다.",
+        "neo/surround",
+        null
+      ],
+      [
+        "입력에 반응하는 HTML 프로토타입",
+        "시연에 필요한 상세 화면과 동작 규칙을 정의하고 AI·MCP를 활용해 HTML 프로토타입으로 구현했습니다. 확인된 시연 동작은 기어·도어 상태에 따른 정차·주행 뷰 전환과 드래그를 통한 차량 회전입니다.",
         "cases/neo-prototype",
         null
       ],
       [
-        "기어·도어·드래그 입력에 반응하는 차량",
-        "기어와 도어 상태에 따라 정차·주행 뷰를 전환하고, 드래그로 3D 차량을 회전하며 상태를 확인하도록 구현했습니다. 주요 기능의 상세 화면과 동작 규칙을 정리한 뒤 AI·MCP를 활용해 조작 가능한 HTML 프로토타입으로 연결했습니다.",
+        "리서치에서 구현까지",
+        "시장·경쟁 제품 벤치마킹 1주, 대표 화면 컨셉 설계와 피드백 반영 2–3주, 상세 화면 디자인과 HTML/API 구현 10일을 배정했습니다. 리서치·디자인·프로토타이핑을 담당했습니다.",
         null,
         null
       ]
     ],
     "spec": [
       [
-        "담당 범위",
-        "리서치 · 대표/상세 화면 디자인 · 프로토타이핑 100%"
+        "프로젝트 성격",
+        "해외 고객사 시연을 위한 통합형 디스플레이 컨셉"
       ],
       [
-        "진행 단계",
-        "벤치마킹 1주 → 컨셉 2–3주 → 상세·HTML/API 구현 10일"
+        "제안 기능",
+        "3D 차량 상태 · 개인화 · 연결성 · 미디어 · 서라운드 뷰"
       ],
       [
-        "상태 연동",
-        "기어·도어 상태에 따른 정차/주행 뷰 전환"
+        "확인된 시연 동작",
+        "기어·도어 상태 전환 · 드래그 차량 회전"
       ],
       [
-        "직접 조작",
-        "드래그를 통한 3D 차량 회전 · 주요 기능 동작"
+        "제작 범위",
+        "리서치 · 화면 디자인 · HTML/API 프로토타이핑"
       ]
     ],
-    "detailImage": "cases/neo-prototype",
+    "detailImage": "neo/interior",
     "thumb": "thumbs/neo",
-    "portrait": false
+    "portrait": false,
+    "iconThemes": [
+      {
+        "title": "기본",
+        "images": [
+          "neo/icon-00",
+          "neo/icon-01",
+          "neo/icon-02",
+          "neo/icon-03",
+          "neo/icon-04",
+          "neo/icon-05",
+          "neo/icon-06",
+          "neo/icon-07"
+        ]
+      },
+      {
+        "title": "파스텔",
+        "images": [
+          "neo/icon-08",
+          "neo/icon-09",
+          "neo/icon-10",
+          "neo/icon-11",
+          "neo/icon-12",
+          "neo/icon-13",
+          "neo/icon-14",
+          "neo/icon-15"
+        ]
+      },
+      {
+        "title": "다크",
+        "images": [
+          "neo/icon-16",
+          "neo/icon-17",
+          "neo/icon-18",
+          "neo/icon-19",
+          "neo/icon-20",
+          "neo/icon-21",
+          "neo/icon-22",
+          "neo/icon-23"
+        ]
+      }
+    ],
+    "links": [
+      [
+        "NEO 프로토타입 체험 · PC 권장",
+        "https://kanavimobility.github.io/neo/"
+      ]
+    ]
   },
   {
     "id": "shift",
@@ -970,7 +1075,28 @@ const projects = [
     ],
     "kind": "personal",
     "thumb": "thumbs/kiosk",
-    "portrait": true
+    "portrait": true,
+    "imageStory": [
+      "2019/kiosk-cover",
+      "2019/kiosk-before-a",
+      "2019/kiosk-before-b",
+      "2019/kiosk-state-00",
+      "2019/kiosk-state-01",
+      "2019/kiosk-state-02",
+      "2019/kiosk-state-03",
+      "2019/kiosk-state-04",
+      "2019/kiosk-state-05",
+      "2019/kiosk-state-06",
+      "2019/kiosk-state-07",
+      "2019/kiosk-state-08",
+      "cases/kiosk-guide",
+      "cases/kiosk-menu",
+      "cases/kiosk-size",
+      "cases/kiosk-pay",
+      "cases/kiosk-payment-options",
+      "cases/kiosk-order-summary"
+    ],
+    "imageOnly": true
   },
   {
     "id": "petchew",
@@ -1062,7 +1188,35 @@ const projects = [
     ],
     "kind": "university",
     "thumb": "thumbs/petchew",
-    "portrait": true
+    "portrait": true,
+    "imageStory": [
+      "2019/petchew-cover",
+      "cases/petchew-product",
+      "cases/petchew-flow",
+      "cases/petchew-journey",
+      "cases/petchew-prototype",
+      "2019/petchew-process-00",
+      "2019/petchew-process-01",
+      "2019/petchew-process-02",
+      "2019/petchew-process-03",
+      "2019/petchew-process-04",
+      "2019/petchew-process-05",
+      "2019/petchew-process-06",
+      "2019/petchew-process-07",
+      "2019/petchew-process-08",
+      "2019/petchew-process-09",
+      "2019/petchew-process-10",
+      "2019/petchew-process-11",
+      "2019/petchew-process-12",
+      "2019/petchew-process-13",
+      "2019/petchew-process-14",
+      "2019/petchew-process-15",
+      "2019/petchew-process-16",
+      "2019/petchew-process-17",
+      "2019/petchew-process-18",
+      "2019/petchew-process-19"
+    ],
+    "imageOnly": true
   },
   {
     "id": "gachon-language",
@@ -1119,7 +1273,13 @@ const projects = [
     ],
     "kind": "business",
     "thumb": "thumbs/gachon-language",
-    "portrait": false
+    "portrait": false,
+    "imageStory": [
+      "2019/gachon-language-cover",
+      "2019/gachon-language-page-a",
+      "2019/gachon-language-page-b"
+    ],
+    "imageOnly": true
   },
   {
     "id": "tomorrow-infographic",
@@ -1167,7 +1327,12 @@ const projects = [
     ],
     "kind": "personal",
     "thumb": "thumbs/tomorrow-infographic",
-    "portrait": false
+    "portrait": false,
+    "imageStory": [
+      "2019/tomorrow-cover",
+      "2019/tomorrow-poster"
+    ],
+    "imageOnly": true
   },
   {
     "id": "sinjeon-poster",
@@ -1219,7 +1384,14 @@ const projects = [
     ],
     "kind": "business",
     "thumb": "thumbs/sinjeon-poster",
-    "portrait": true
+    "portrait": true,
+    "imageStory": [
+      "2019/sinjeon-cover",
+      "2019/sinjeon-poster-b",
+      "2019/sinjeon-web-a",
+      "2019/sinjeon-web-b"
+    ],
+    "imageOnly": true
   },
   {
     "id": "aloha-hawaii",
@@ -1266,7 +1438,11 @@ const projects = [
     ],
     "kind": "business",
     "thumb": "thumbs/aloha-hawaii",
-    "portrait": false
+    "portrait": false,
+    "imageStory": [
+      "2019/aloha-hawaii-cover"
+    ],
+    "imageOnly": true
   },
   {
     "id": "hawaii-gachon",
@@ -1313,7 +1489,11 @@ const projects = [
     ],
     "kind": "business",
     "thumb": "thumbs/hawaii-gachon",
-    "portrait": false
+    "portrait": false,
+    "imageStory": [
+      "2019/hawaii-gachon-cover"
+    ],
+    "imageOnly": true
   },
   {
     "id": "english-goldenbell",
@@ -1356,7 +1536,12 @@ const projects = [
     ],
     "kind": "business",
     "thumb": "thumbs/english-goldenbell",
-    "portrait": true
+    "portrait": true,
+    "imageStory": [
+      "2019/goldenbell-cover",
+      "2019/goldenbell-poster-9"
+    ],
+    "imageOnly": true
   },
   {
     "id": "bongousse",
@@ -1425,7 +1610,25 @@ const projects = [
     ],
     "kind": "university",
     "thumb": "thumbs/bongousse",
-    "portrait": false
+    "portrait": false,
+    "imageStory": [
+      "2019/bongousse-cover",
+      "2019/bongousse-sketch",
+      "2019/bongousse-card",
+      "2019/bongousse-manual-cover",
+      "2019/bongousse-manual-01",
+      "2019/bongousse-manual-02",
+      "2019/bongousse-manual-03",
+      "2019/bongousse-manual-04",
+      "2019/bongousse-manual-05",
+      "2019/bongousse-manual-06",
+      "2019/bongousse-manual-07",
+      "2019/bongousse-manual-08",
+      "2019/bongousse-manual-09",
+      "2019/bongousse-manual-10",
+      "2019/bongousse-manual-11"
+    ],
+    "imageOnly": true
   },
   {
     "id": "honeybomb",
@@ -1500,7 +1703,31 @@ const projects = [
     ],
     "kind": "university",
     "thumb": "thumbs/honeybomb",
-    "portrait": false
+    "portrait": false,
+    "imageStory": [
+      "2019/honeybomb-cover",
+      "2019/honey-illustration-00",
+      "2019/honey-illustration-01",
+      "2019/honey-illustration-02",
+      "2019/honey-illustration-03",
+      "2019/honey-illustration-04",
+      "2019/honey-illustration-05",
+      "2019/honey-illustration-06",
+      "2019/honey-illustration-07",
+      "2019/honey-illustration-08",
+      "2019/honey-illustration-09",
+      "2019/honey-illustration-10",
+      "2019/honey-illustration-11",
+      "2019/honey-goods-00",
+      "2019/honey-goods-01",
+      "2019/honey-goods-02",
+      "2019/honey-goods-03",
+      "2019/honey-goods-04",
+      "2019/honey-goods-05",
+      "2019/honey-goods-06",
+      "2019/honey-goods-07"
+    ],
+    "imageOnly": true
   },
   {
     "id": "dodo",
@@ -1550,7 +1777,13 @@ const projects = [
     ],
     "kind": "university",
     "thumb": "thumbs/dodo",
-    "portrait": true
+    "portrait": true,
+    "imageStory": [
+      "2019/dodo-cover",
+      "2019/dodo-case-a",
+      "2019/dodo-case-b"
+    ],
+    "imageOnly": true
   },
   {
     "id": "halla",
@@ -1597,7 +1830,14 @@ const projects = [
     ],
     "kind": "personal",
     "thumb": "thumbs/halla",
-    "portrait": false
+    "portrait": false,
+    "imageStory": [
+      "2019/halla-cover",
+      "2019/halla-poster",
+      "2019/halla-illustration-a",
+      "2019/halla-illustration-b"
+    ],
+    "imageOnly": true
   },
   {
     "id": "mistertime",
@@ -1653,7 +1893,19 @@ const projects = [
     ],
     "kind": "personal",
     "thumb": "thumbs/mistertime",
-    "portrait": false
+    "portrait": false,
+    "imageStory": [
+      "2019/mistertime-cover",
+      "2019/mistertime-scene-01",
+      "2019/mistertime-scene-02",
+      "2019/mistertime-scene-03",
+      "2019/mistertime-scene-04",
+      "2019/mistertime-scene-05",
+      "2019/mistertime-scene-06",
+      "2019/mistertime-scene-07",
+      "2019/mistertime-scene-08"
+    ],
+    "imageOnly": true
   },
   {
     "id": "locknlock",
@@ -1700,6 +1952,11 @@ const projects = [
     ],
     "kind": "university",
     "thumb": "thumbs/locknlock",
-    "portrait": false
+    "portrait": false,
+    "imageStory": [
+      "2019/locknlock-cover",
+      "2019/locknlock-page-turn"
+    ],
+    "imageOnly": true
   }
 ];

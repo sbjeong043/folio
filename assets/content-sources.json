@@ -3,14 +3,16 @@
     "id": "neo",
     "title": "NEO",
     "sources": [
-      "2026:1265:41546",
-      "2026:1268:41588"
+      "NEO_Integrated_Display_Concept_KR.pptx P2–11",
+      "2026 portfolio PDF P4–5"
     ],
-    "sections": 3,
-    "images": 2,
+    "sections": 11,
+    "images": 35,
     "collection": null,
     "sourcePages": [],
-    "period": "리서치 1주 / 컨셉 2–3주 / 상세·구현 10일"
+    "period": "리서치 1주 / 컨셉 2–3주 / 상세·구현 10일",
+    "prototype": "https://kanavimobility.github.io/neo/",
+    "prototypePlatform": "PC recommended"
   },
   {
     "id": "shift",
@@ -185,7 +187,7 @@
       "2019 PDF pages 1–5"
     ],
     "sections": 6,
-    "images": 7,
+    "images": 18,
     "collection": "2019",
     "sourcePages": [
       1,
@@ -194,7 +196,8 @@
       4,
       5
     ],
-    "period": "2019.03 — 05"
+    "period": "2019.03 — 05",
+    "presentation": "image-only"
   },
   {
     "id": "petchew",
@@ -203,13 +206,14 @@
       "2019 PDF pages 6–7"
     ],
     "sections": 4,
-    "images": 5,
+    "images": 25,
     "collection": "2019",
     "sourcePages": [
       6,
       7
     ],
-    "period": "2014.09 — 12"
+    "period": "2014.09 — 12",
+    "presentation": "image-only"
   },
   {
     "id": "gachon-language",
@@ -220,7 +224,9 @@
       9
     ],
     "period": "2018.04–05",
-    "sections": 3
+    "sections": 3,
+    "presentation": "image-only",
+    "images": 3
   },
   {
     "id": "tomorrow-infographic",
@@ -231,7 +237,9 @@
       11
     ],
     "period": "2019.03",
-    "sections": 2
+    "sections": 2,
+    "presentation": "image-only",
+    "images": 2
   },
   {
     "id": "sinjeon-poster",
@@ -241,7 +249,9 @@
       12
     ],
     "period": "2018.04.23–25",
-    "sections": 2
+    "sections": 2,
+    "presentation": "image-only",
+    "images": 4
   },
   {
     "id": "aloha-hawaii",
@@ -251,7 +261,9 @@
       13
     ],
     "period": "2019.04",
-    "sections": 2
+    "sections": 2,
+    "presentation": "image-only",
+    "images": 1
   },
   {
     "id": "hawaii-gachon",
@@ -261,7 +273,9 @@
       14
     ],
     "period": "2019.04",
-    "sections": 2
+    "sections": 2,
+    "presentation": "image-only",
+    "images": 1
   },
   {
     "id": "english-goldenbell",
@@ -271,7 +285,9 @@
       15
     ],
     "period": "2019.04",
-    "sections": 2
+    "sections": 2,
+    "presentation": "image-only",
+    "images": 2
   },
   {
     "id": "bongousse",
@@ -282,7 +298,9 @@
       17
     ],
     "period": "2015.07–12",
-    "sections": 3
+    "sections": 3,
+    "presentation": "image-only",
+    "images": 15
   },
   {
     "id": "honeybomb",
@@ -291,14 +309,15 @@
       "2019 PDF pages 18–20"
     ],
     "sections": 2,
-    "images": 6,
+    "images": 21,
     "collection": "2019",
     "sourcePages": [
       18,
       19,
       20
     ],
-    "period": "2015.07 — 12"
+    "period": "2015.07 — 12",
+    "presentation": "image-only"
   },
   {
     "id": "dodo",
@@ -308,7 +327,9 @@
       21
     ],
     "period": "2014.03–06",
-    "sections": 2
+    "sections": 2,
+    "presentation": "image-only",
+    "images": 3
   },
   {
     "id": "halla",
@@ -319,7 +340,9 @@
       23
     ],
     "period": "2016.05",
-    "sections": 2
+    "sections": 2,
+    "presentation": "image-only",
+    "images": 4
   },
   {
     "id": "mistertime",
@@ -329,7 +352,9 @@
       24
     ],
     "period": "2018.03",
-    "sections": 2
+    "sections": 2,
+    "presentation": "image-only",
+    "images": 9
   },
   {
     "id": "locknlock",
@@ -339,6 +364,8 @@
       25
     ],
     "period": "2014.03–04",
-    "sections": 2
+    "sections": 2,
+    "presentation": "image-only",
+    "images": 2
   }
 ]

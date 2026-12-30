@@ -1,0 +1,308 @@
+[
+  {
+    "asset": "neo/layout",
+    "file": "outputs\\PNG\\neo\\layout.png",
+    "size": [
+      1920,
+      1080
+    ],
+    "source": "PPT6 original home UI; PPT4 layout definitions represented as editable labels"
+  },
+  {
+    "asset": "neo/home",
+    "file": "outputs\\PNG\\neo\\home.png",
+    "size": [
+      1920,
+      1080
+    ],
+    "source": "PPT6"
+  },
+  {
+    "asset": "neo/left-right",
+    "file": "outputs\\PNG\\neo\\left-right.png",
+    "size": [
+      1920,
+      1080
+    ],
+    "source": "PPT7"
+  },
+  {
+    "asset": "neo/theme-red",
+    "file": "outputs\\PNG\\neo\\theme-red.png",
+    "size": [
+      1920,
+      1080
+    ],
+    "source": "PPT8"
+  },
+  {
+    "asset": "neo/shortcut",
+    "file": "outputs\\PNG\\neo\\shortcut.png",
+    "size": [
+      1920,
+      1080
+    ],
+    "source": "PPT10"
+  },
+  {
+    "asset": "neo/interior",
+    "file": "outputs\\PNG\\neo\\interior.png",
+    "size": [
+      1672,
+      941
+    ],
+    "source": "PPT11"
+  },
+  {
+    "asset": "neo/interior-screen",
+    "file": "outputs\\PNG\\neo\\interior-screen.png",
+    "size": [
+      1688,
+      955
+    ],
+    "source": "PPT11"
+  },
+  {
+    "asset": "neo/driving",
+    "file": "outputs\\PNG\\neo\\driving.png",
+    "size": [
+      2419,
+      1363
+    ],
+    "source": "PDF5"
+  },
+  {
+    "asset": "neo/surround",
+    "file": "outputs\\PNG\\neo\\surround.png",
+    "size": [
+      2429,
+      1353
+    ],
+    "source": "PDF5"
+  },
+  {
+    "asset": "neo/settings",
+    "file": "outputs\\PNG\\neo\\settings.png",
+    "size": [
+      2427,
+      1359
+    ],
+    "source": "PDF5"
+  },
+  {
+    "asset": "neo/icon-00",
+    "file": "outputs\\PNG\\neo\\icon-00.png",
+    "size": [
+      256,
+      252
+    ],
+    "source": "PPT9"
+  },
+  {
+    "asset": "neo/icon-01",
+    "file": "outputs\\PNG\\neo\\icon-01.png",
+    "size": [
+      252,
+      252
+    ],
+    "source": "PPT9"
+  },
+  {
+    "asset": "neo/icon-02",
+    "file": "outputs\\PNG\\neo\\icon-02.png",
+    "size": [
+      252,
+      252
+    ],
+    "source": "PPT9"
+  },
+  {
+    "asset": "neo/icon-03",
+    "file": "outputs\\PNG\\neo\\icon-03.png",
+    "size": [
+      252,
+      252
+    ],
+    "source": "PPT9"
+  },
+  {
+    "asset": "neo/icon-04",
+    "file": "outputs\\PNG\\neo\\icon-04.png",
+    "size": [
+      256,
+      252
+    ],
+    "source": "PPT9"
+  },
+  {
+    "asset": "neo/icon-05",
+    "file": "outputs\\PNG\\neo\\icon-05.png",
+    "size": [
+      252,
+      252
+    ],
+    "source": "PPT9"
+  },
+  {
+    "asset": "neo/icon-06",
+    "file": "outputs\\PNG\\neo\\icon-06.png",
+    "size": [
+      252,
+      252
+    ],
+    "source": "PPT9"
+  },
+  {
+    "asset": "neo/icon-07",
+    "file": "outputs\\PNG\\neo\\icon-07.png",
+    "size": [
+      256,
+      252
+    ],
+    "source": "PPT9"
+  },
+  {
+    "asset": "neo/icon-08",
+    "file": "outputs\\PNG\\neo\\icon-08.png",
+    "size": [
+      256,
+      252
+    ],
+    "source": "PPT9"
+  },
+  {
+    "asset": "neo/icon-09",
+    "file": "outputs\\PNG\\neo\\icon-09.png",
+    "size": [
+      252,
+      252
+    ],
+    "source": "PPT9"
+  },
+  {
+    "asset": "neo/icon-10",
+    "file": "outputs\\PNG\\neo\\icon-10.png",
+    "size": [
+      252,
+      252
+    ],
+    "source": "PPT9"
+  },
+  {
+    "asset": "neo/icon-11",
+    "file": "outputs\\PNG\\neo\\icon-11.png",
+    "size": [
+      252,
+      252
+    ],
+    "source": "PPT9"
+  },
+  {
+    "asset": "neo/icon-12",
+    "file": "outputs\\PNG\\neo\\icon-12.png",
+    "size": [
+      256,
+      252
+    ],
+    "source": "PPT9"
+  },
+  {
+    "asset": "neo/icon-13",
+    "file": "outputs\\PNG\\neo\\icon-13.png",
+    "size": [
+      252,
+      252
+    ],
+    "source": "PPT9"
+  },
+  {
+    "asset": "neo/icon-14",
+    "file": "outputs\\PNG\\neo\\icon-14.png",
+    "size": [
+      252,
+      252
+    ],
+    "source": "PPT9"
+  },
+  {
+    "asset": "neo/icon-15",
+    "file": "outputs\\PNG\\neo\\icon-15.png",
+    "size": [
+      256,
+      252
+    ],
+    "source": "PPT9"
+  },
+  {
+    "asset": "neo/icon-16",
+    "file": "outputs\\PNG\\neo\\icon-16.png",
+    "size": [
+      256,
+      252
+    ],
+    "source": "PPT9"
+  },
+  {
+    "asset": "neo/icon-17",
+    "file": "outputs\\PNG\\neo\\icon-17.png",
+    "size": [
+      252,
+      252
+    ],
+    "source": "PPT9"
+  },
+  {
+    "asset": "neo/icon-18",
+    "file": "outputs\\PNG\\neo\\icon-18.png",
+    "size": [
+      252,
+      252
+    ],
+    "source": "PPT9"
+  },
+  {
+    "asset": "neo/icon-19",
+    "file": "outputs\\PNG\\neo\\icon-19.png",
+    "size": [
+      252,
+      252
+    ],
+    "source": "PPT9"
+  },
+  {
+    "asset": "neo/icon-20",
+    "file": "outputs\\PNG\\neo\\icon-20.png",
+    "size": [
+      256,
+      252
+    ],
+    "source": "PPT9"
+  },
+  {
+    "asset": "neo/icon-21",
+    "file": "outputs\\PNG\\neo\\icon-21.png",
+    "size": [
+      252,
+      252
+    ],
+    "source": "PPT9"
+  },
+  {
+    "asset": "neo/icon-22",
+    "file": "outputs\\PNG\\neo\\icon-22.png",
+    "size": [
+      252,
+      252
+    ],
+    "source": "PPT9"
+  },
+  {
+    "asset": "neo/icon-23",
+    "file": "outputs\\PNG\\neo\\icon-23.png",
+    "size": [
+      256,
+      252
+    ],
+    "source": "PPT9"
+  }
+]
