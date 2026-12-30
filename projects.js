@@ -1,4 +1,3 @@
-/* Portfolio content audited against user-provided sources and project references. */
 const projects = [
   {
     "id": "neo",
@@ -48,7 +47,10 @@ const projects = [
         "직접 조작",
         "드래그를 통한 3D 차량 회전 · 주요 기능 동작"
       ]
-    ]
+    ],
+    "detailImage": "cases/neo-prototype",
+    "thumb": "thumbs/neo",
+    "portrait": false
   },
   {
     "id": "shift",
@@ -151,7 +153,9 @@ const projects = [
       ]
     ],
     "presentation": "kanavi-shift",
-    "reference": "https://kanaviauto1.creatorlink.net/Reference-Project/view/5735385"
+    "reference": "https://kanaviauto1.creatorlink.net/Reference-Project/view/5735385",
+    "thumb": "thumbs/shift",
+    "portrait": false
   },
   {
     "id": "routine",
@@ -205,7 +209,13 @@ const projects = [
         "등록 특허",
         "공동발명 · 등록번호 10-2961459 / 출원번호 10-2025-0117027"
       ]
-    ]
+    ],
+    "heroImages": [
+      "cases/routine-explore",
+      "cases/routine-editor"
+    ],
+    "thumb": "thumbs/routine",
+    "portrait": false
   },
   {
     "id": "driving",
@@ -264,7 +274,13 @@ const projects = [
         "특허",
         "특허 출원 중"
       ]
-    ]
+    ],
+    "heroImages": [
+      "cases/driving-journal-ui",
+      "cases/driving-badge-ui"
+    ],
+    "thumb": "thumbs/driving",
+    "portrait": false
   },
   {
     "id": "ai",
@@ -314,7 +330,10 @@ const projects = [
         "프로젝트 맥락",
         "Shift+ 신규 기능 컨셉"
       ]
-    ]
+    ],
+    "detailImage": "cases/ai-screen",
+    "thumb": "thumbs/ai",
+    "portrait": false
   },
   {
     "id": "cluster",
@@ -386,7 +405,9 @@ const projects = [
         "알림",
         "중요도별 2유형 · High-Priority는 필요한 조치 전 자동 종료하지 않음"
       ]
-    ]
+    ],
+    "thumb": "thumbs/cluster",
+    "portrait": false
   },
   {
     "id": "react",
@@ -398,7 +419,7 @@ const projects = [
     "role": "컨셉 디자인 100% · 디자인 시스템 100%",
     "period": "2023.10 컨셉 / 2023.11 전체 화면 / 2024.03 개발 대응",
     "desc": "다양한 사용자에게 익숙하고 유연한 홈.",
-    "body": "인도향 Display Audio와 기존 차량 디스플레이의 사용성을 개선해 애프터마켓용 UX/UI를 제안한 프로젝트입니다. HMI 디자이너 1명·GUI 디자이너 1명으로 진행했으며, 컨셉 디자인과 디자인 시스템을 담당했습니다.",
+    "body": "인도향 Display Audio와 기존 차량 디스플레이의 사용성을 개선해 애프터마켓용 UX/UI를 제안한 프로젝트입니다. HMI 디자이너 1명·GUI 디자이너 1명으로 진행했으며, 컨셉 디자인과 디자인 시스템을 담당했습니다.\n\nAndroid Auto·CarPlay의 유·무선 연결 인증 사양을 검토하고 멀티 해상도에 대응하는 Figma 디자인 시스템으로 정리했습니다.",
     "sections": [
       [
         "앱에 들어가야만 정보를 알 수 있는 홈",
@@ -458,7 +479,9 @@ const projects = [
         "확장 체계",
         "고객사별 색상·형태·컴포넌트 전환"
       ]
-    ]
+    ],
+    "thumb": "thumbs/react",
+    "portrait": false
   },
   {
     "id": "cradle",
@@ -511,7 +534,9 @@ const projects = [
         "주요 기능",
         "홈 · 전화 · 메시지 · 차량 사운드 설정"
       ]
-    ]
+    ],
+    "thumb": "thumbs/cradle",
+    "portrait": false
   },
   {
     "id": "bigbox",
@@ -561,7 +586,9 @@ const projects = [
         "결제·피드백",
         "차내 결제, 세차 진행·완료 상태 애니메이션"
       ]
-    ]
+    ],
+    "thumb": "thumbs/bigbox",
+    "portrait": false
   },
   {
     "id": "avtovaz",
@@ -611,7 +638,9 @@ const projects = [
         "결과물",
         "3개 테마 검토 · 최종 A안 데모"
       ]
-    ]
+    ],
+    "thumb": "thumbs/avtovaz",
+    "portrait": false
   },
   {
     "id": "mahindra-concept",
@@ -661,7 +690,9 @@ const projects = [
         "대표 화면",
         "Widget · All Menu · Music"
       ]
-    ]
+    ],
+    "thumb": "thumbs/mahindra-concept",
+    "portrait": false
   },
   {
     "id": "bhmc",
@@ -672,7 +703,7 @@ const projects = [
     "role": "Design 10% · Screen variation · Guideline",
     "period": "2019 — 2022",
     "desc": "글로벌 양산 환경에서 쌓은 인포테인먼트 경험.",
-    "body": "베이징 현대 DN8C(Sonata)의 개발 단계부터 양산·파생까지 총 7종 차량의 디자인 검토와 디자인 시스템 제작·관리를 수행했습니다. 디자인 10%·화면 파생 작업·가이드라인을 담당했으며, DL3C의 Tuan You 주유 서비스와 모바일 서비스 연동 PoC의 GUI 디자인에도 참여했습니다.",
+    "body": "베이징 현대 DN8C(Sonata)의 개발 단계부터 양산·파생까지 총 7종 차량의 디자인 검토와 디자인 시스템 제작·관리를 수행했습니다. 디자인 10%·화면 파생 작업·가이드라인을 담당했으며, DL3C의 Tuan You 주유 서비스와 모바일 서비스 연동 PoC의 GUI 디자인에도 참여했습니다.\n\n12.8인치 AVNT 디스플레이 사양을 분석하고 대표 화면을 기준으로 Screen Variation·Theme 작업을 진행했습니다. 개발 단계의 GUI 검수와 UI 컴포넌트 오류 대응, 주유·세차 연동 앱의 양산 적용을 수행했습니다.",
     "brand": "HYUNDAI / KIA",
     "spec": [
       [
@@ -718,7 +749,9 @@ const projects = [
         null,
         null
       ]
-    ]
+    ],
+    "thumb": "thumbs/bhmc",
+    "portrait": false
   },
   {
     "id": "mahindra",
@@ -730,7 +763,7 @@ const projects = [
     "period": "양산 프로젝트",
     "brand": "MAHINDRA",
     "desc": "차량에 탑재된 8인치 Display Audio 경험.",
-    "body": "마힌드라 양산 인포테인먼트 프로젝트에서 파생 모델 화면과 다국어·좌우 반전 가이드를 작성했습니다. 8인치 Display Audio는 터치 화면과 물리 버튼을 함께 사용하며 미디어·스마트폰 연결·주행 정보·후방 확인 기능을 제공합니다. 아래 제품 사진과 GUI는 공급사의 공개 레퍼런스입니다.",
+    "body": "마힌드라 양산 인포테인먼트 프로젝트에서 파생 모델 화면과 다국어·좌우 반전 가이드를 작성했습니다. 8인치 Display Audio는 터치 화면과 물리 버튼을 함께 사용하며 미디어·스마트폰 연결·주행 정보·후방 확인 기능을 제공합니다. 아래 제품 사진과 GUI는 공급사의 공개 레퍼런스입니다.\n\n마힌드라의 파생 모델인 닛산 화면 작업에도 참여했습니다. 파생 모델의 디자인 기준과 다국어 레이아웃을 함께 관리하고, 아랍어 RTL 반전 화면과 개발 구현을 검토했습니다.",
     "links": [
       [
         "카네비 오토모티브 · 제품/화면 원문",
@@ -785,7 +818,9 @@ const projects = [
         "차량 기능",
         "후방 카메라 · USB 오디오/비디오 재생"
       ]
-    ]
+    ],
+    "thumb": "thumbs/mahindra",
+    "portrait": false
   },
   {
     "id": "nami",
@@ -797,7 +832,7 @@ const projects = [
     "period": "양산 프로젝트",
     "brand": "NAMI",
     "desc": "실제 차량 안에서 이어지는 디지털 경험.",
-    "body": "NAMI 양산 프로젝트에서 디자인 검토와 사양 관리를 담당했습니다. 아래는 2024년 공개된 AURUS Senat 개선 모델의 제품 레퍼런스입니다. 차량 실내의 디스플레이 배치와 디지털 클러스터의 정보 표현을 소개합니다.",
+    "body": "NAMI 양산 프로젝트에서 디자인 검토와 사양 관리를 담당했습니다. 아래는 2024년 공개된 AURUS Senat 개선 모델의 제품 레퍼런스입니다. 차량 실내의 디스플레이 배치와 디지털 클러스터의 정보 표현을 소개합니다.\n\nIC·FIU·Passenger·Rear 등 5개 디스플레이의 사양과 Wireframe을 검토하고 개발 가능성을 정리했습니다. 담당 범위는 디자인 검토와 사양 관리입니다.",
     "links": [
       [
         "모델·사진 출처 · Авторевю / NAMI, 2024.05.07",
@@ -834,20 +869,47 @@ const projects = [
         "자료 시점",
         "2024년 5월 7일 · 개선 모델 공개 자료"
       ]
-    ]
+    ],
+    "thumb": "thumbs/nami",
+    "portrait": false
   },
   {
     "id": "kiosk",
     "title": "함께 주문하는 키오스크",
     "sub": "McDonald’s 키오스크 리디자인 · 개인 작업",
     "cat": "personal",
-    "image": "kiosk",
+    "image": "2019/kiosk-cover",
     "year": "2019",
     "role": "UI 기획 100% · 디자인 100%",
     "period": "2019.03 — 05",
     "desc": "처음 이용하는 사람도, 익숙하게 주문하도록.",
     "body": "디지털 기기 사용에 익숙하지 않은 사용자가 맥도날드 무인 주문기로 주문하는 영상을 보고 시작한 개인 리디자인 프로젝트입니다. 처음 주문하는 사람을 위한 함께 주문하기 가이드와 기프트콘 상품 바로 주문 기능을 제안했습니다. UI 기획과 디자인은 각각 100% 담당했습니다.",
     "sections": [
+      [
+        "기존 주문 경험과 디자인 방향",
+        "가독성이 낮은 카테고리·서체·아이콘 간격, 잦은 화면 전환과 한정된 결제 방식을 개선 대상으로 정리했습니다. 가로형 카테고리, 친근한 브랜드 색상, 함께 주문하기와 기프트콘 바로 주문을 제안했습니다.",
+        [
+          "2019/kiosk-before-a",
+          "2019/kiosk-before-b"
+        ],
+        null
+      ],
+      [
+        "메뉴 구성과 주문 상태의 화면 전개",
+        "메뉴를 고르고 제품 구성과 크기를 설정하는 화면, 함께 주문하기의 안내·강조 상태를 디자인했습니다.",
+        [
+          "2019/kiosk-state-00",
+          "2019/kiosk-state-01",
+          "2019/kiosk-state-02",
+          "2019/kiosk-state-03",
+          "2019/kiosk-state-04",
+          "2019/kiosk-state-05",
+          "2019/kiosk-state-06",
+          "2019/kiosk-state-07",
+          "2019/kiosk-state-08"
+        ],
+        null
+      ],
       [
         "읽기 어렵고 자주 전환되는 주문 화면",
         "기존 무인 주문기의 카테고리·폰트·아이콘 간격과 잦은 화면 전환, 제한적인 결제 방식을 분석했습니다. 한 화면 안에서 메뉴를 구성하고 읽기 쉬운 가로형 카테고리와 브랜드 색상을 사용하는 방향을 정했습니다.",
@@ -897,14 +959,25 @@ const projects = [
         "화면 크기",
         "1200×2060"
       ]
-    ]
+    ],
+    "collection": "2019",
+    "sourcePages": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "kind": "personal",
+    "thumb": "thumbs/kiosk",
+    "portrait": true
   },
   {
     "id": "petchew",
     "title": "PETCHEW",
     "sub": "반려동물 케어 서비스 · 대학 프로젝트",
     "cat": "personal",
-    "image": "petchew",
+    "image": "2019/petchew-cover",
     "year": "2014",
     "role": "팀장 · 핵심 아이디어 100% · UI 기획/디자인 각 33.3% · 영상 100%",
     "period": "2014.09 — 12",
@@ -931,6 +1004,33 @@ const projects = [
         "화면 흐름을 프로토타입으로 확인하고 서비스의 이용 과정을 앱 구동 영상으로 정리했습니다. 핵심 아이디어와 영상은 단독 작업이며, 기획·디자인의 나머지 과정은 팀으로 함께 진행했습니다.",
         "cases/petchew-prototype",
         null
+      ],
+      [
+        "리서치부터 브랜딩까지의 전체 과정",
+        "Lean Canvas, Interview, Affinity Note, Customer Journey Map, Persona, Flow Model, Sequence Model, Key Idea, UI Flow, Prototyping, Storyboard·Wireframe, Branding, Concept Product의 순서로 서비스를 구체화했습니다.",
+        [
+          "2019/petchew-process-00",
+          "2019/petchew-process-01",
+          "2019/petchew-process-02",
+          "2019/petchew-process-03",
+          "2019/petchew-process-04",
+          "2019/petchew-process-05",
+          "2019/petchew-process-06",
+          "2019/petchew-process-07",
+          "2019/petchew-process-08",
+          "2019/petchew-process-09",
+          "2019/petchew-process-10",
+          "2019/petchew-process-11",
+          "2019/petchew-process-12",
+          "2019/petchew-process-13",
+          "2019/petchew-process-14",
+          "2019/petchew-process-15",
+          "2019/petchew-process-16",
+          "2019/petchew-process-17",
+          "2019/petchew-process-18",
+          "2019/petchew-process-19"
+        ],
+        null
       ]
     ],
     "spec": [
@@ -954,14 +1054,385 @@ const projects = [
         "앱 구동 영상",
         "100%"
       ]
-    ]
+    ],
+    "collection": "2019",
+    "sourcePages": [
+      6,
+      7
+    ],
+    "kind": "university",
+    "thumb": "thumbs/petchew",
+    "portrait": true
+  },
+  {
+    "id": "gachon-language",
+    "title": "국제어학원 웹사이트",
+    "cat": "visual",
+    "sub": "가천대학교 국제어학원 · 웹 UI 디자인",
+    "year": "2018",
+    "period": "2018.04–05",
+    "role": "UI 기획 33.3% · 디자인 100% · HTML 33.3%",
+    "desc": "학교의 정보를 명확하게 탐색하는 웹사이트.",
+    "body": "가천대학교 국제어학원 웹사이트 제작 프로젝트입니다. 전체 폭을 활용한 레이아웃, 이미지 소스 제작과 간단한 HTML 작업을 맡았습니다. 학교의 로고 색상을 메뉴와 강조 요소에 적용했습니다.",
+    "image": "2019/gachon-language-cover",
+    "sections": [
+      [
+        "전체 폭을 활용한 정보 구성",
+        "화면을 100% 폭으로 구성하고, 상단 메뉴와 메인 이미지를 기준으로 페이지의 정보를 정리했습니다.",
+        null,
+        null
+      ],
+      [
+        "브랜드 색상으로 메뉴 상태를 구분하다",
+        "가천대학교 로고 색상을 카테고리에 적용하고, 마우스를 올린 항목의 색상을 바꿔 현재 탐색 대상을 구분하도록 디자인했습니다.",
+        [
+          "2019/gachon-language-page-a",
+          "2019/gachon-language-page-b"
+        ],
+        null
+      ],
+      [
+        "같은 구조로 이어지는 상세 페이지",
+        "상단 메뉴 아래에는 카테고리별 이미지를, 왼쪽에는 하위 메뉴를 배치했습니다. 중앙의 설명 영역으로 각 카테고리 내용을 강조했습니다.",
+        null,
+        null
+      ]
+    ],
+    "spec": [
+      [
+        "작업 유형",
+        "실무 웹사이트 제작"
+      ],
+      [
+        "기여 범위",
+        "UI 기획 33.3% · 디자인 100% · HTML 33.3%"
+      ],
+      [
+        "서체",
+        "나눔스퀘어 · 나눔바른고딕"
+      ]
+    ],
+    "collection": "2019",
+    "sourcePages": [
+      8,
+      9
+    ],
+    "kind": "business",
+    "thumb": "thumbs/gachon-language",
+    "portrait": false
+  },
+  {
+    "id": "tomorrow-infographic",
+    "title": "내일 뭐하지",
+    "cat": "personal",
+    "sub": "청년실업 인포그래픽 · 포스터",
+    "year": "2019",
+    "period": "2019.03",
+    "role": "디자인 100%",
+    "desc": "복잡한 사회 현상을 일러스트와 데이터로.",
+    "body": "청년실업률과 체감실업률이 차이 나는 이유를 설명하는 기사·카드뉴스를 바탕으로 제작한 개인 인포그래픽입니다. 청년실업의 개념과 사회 변화를 그래프와 일러스트로 표현했습니다.",
+    "image": "2019/tomorrow-cover",
+    "sections": [
+      [
+        "청년실업을 설명하는 하나의 이야기",
+        "할 일 없는 청년을 나타내는 제목 아래에 실업자의 개념, 실업률의 차이, 청년실업 증가에 따른 사회 변화를 묶었습니다.",
+        null,
+        null
+      ],
+      [
+        "숫자와 일러스트를 함께 읽다",
+        "증가 추이와 비율은 그래프로 표현하고, 청년의 상황을 인물과 사물 일러스트로 연결했습니다.",
+        "2019/tomorrow-poster",
+        null
+      ]
+    ],
+    "spec": [
+      [
+        "작업 유형",
+        "개인 인포그래픽"
+      ],
+      [
+        "기여도",
+        "디자인 100%"
+      ],
+      [
+        "서체",
+        "Sandoll 격동고딕 · 고딕 Neo 1 · 배달의민족 주아"
+      ]
+    ],
+    "collection": "2019",
+    "sourcePages": [
+      10,
+      11
+    ],
+    "kind": "personal",
+    "thumb": "thumbs/tomorrow-infographic",
+    "portrait": false
+  },
+  {
+    "id": "sinjeon-poster",
+    "title": "신전의 맛 · 매운맛 신전",
+    "cat": "visual",
+    "sub": "신전떡볶이 · 포스터 및 웹 광고",
+    "year": "2018",
+    "period": "2018.04.23–25",
+    "role": "디자인 100%",
+    "desc": "매운맛을 강하게 전달하는 광고 포스터.",
+    "body": "신전떡볶이의 매운맛을 홍보하기 위해 제작한 실무 포스터 디자인입니다. 두 가지 포스터와 웹 버전으로 전개했습니다.",
+    "image": "2019/sinjeon-cover",
+    "sections": [
+      [
+        "같은 메시지, 두 가지 시각 표현",
+        "신전의 맛과 매운맛 신전이라는 메시지를 각각의 포스터로 구성했습니다.",
+        [
+          "2019/sinjeon-poster-b"
+        ],
+        null
+      ],
+      [
+        "웹에서 이어지는 광고",
+        "포스터의 메시지와 이미지를 가로형 웹 광고로 확장했습니다.",
+        [
+          "2019/sinjeon-web-a",
+          "2019/sinjeon-web-b"
+        ],
+        null
+      ]
+    ],
+    "spec": [
+      [
+        "작업 유형",
+        "실무 포스터 · 웹 광고"
+      ],
+      [
+        "기여도",
+        "디자인 100%"
+      ],
+      [
+        "서체",
+        "Sandoll 격동고딕 · 고딕 Neo 1 · 안단테"
+      ]
+    ],
+    "collection": "2019",
+    "sourcePages": [
+      12
+    ],
+    "kind": "business",
+    "thumb": "thumbs/sinjeon-poster",
+    "portrait": true
+  },
+  {
+    "id": "aloha-hawaii",
+    "title": "알로하와이 어학연수",
+    "cat": "visual",
+    "sub": "가천대학교 국제어학원 · 프로그램 포스터",
+    "year": "2019",
+    "period": "2019.04",
+    "role": "디자인 100%",
+    "desc": "하와이로 떠나는 모습을 상상하다.",
+    "body": "가천대학교 국제어학원의 하와이 어학연수 프로그램을 알리는 실무 포스터입니다. 하와이로 떠나는 학생의 모습을 일러스트로 제작했습니다.",
+    "image": "2019/aloha-hawaii-cover",
+    "sections": [
+      [
+        "프로그램의 경험을 일러스트로",
+        "해외 어학연수를 떠나는 자신의 모습을 상상할 수 있도록 학생과 하와이의 이미지를 연결했습니다.",
+        null,
+        null
+      ],
+      [
+        "정보와 분위기를 함께 전달하다",
+        "프로그램 안내를 읽을 수 있는 정보 영역과 하와이의 분위기를 전달하는 일러스트를 한 장의 포스터에 배치했습니다.",
+        null,
+        null
+      ]
+    ],
+    "spec": [
+      [
+        "작업 유형",
+        "실무 홍보 포스터"
+      ],
+      [
+        "기여도",
+        "디자인 100%"
+      ],
+      [
+        "서체",
+        "Sandoll 호요요 · 격동굴림 · 고딕 Neo Cond"
+      ]
+    ],
+    "collection": "2019",
+    "sourcePages": [
+      13
+    ],
+    "kind": "business",
+    "thumb": "thumbs/aloha-hawaii",
+    "portrait": false
+  },
+  {
+    "id": "hawaii-gachon",
+    "title": "하와이 가천 프로그램",
+    "cat": "visual",
+    "sub": "가천대학교 국제어학원 · 프로그램 포스터",
+    "year": "2019",
+    "period": "2019.04",
+    "role": "디자인 100%",
+    "desc": "두 프로그램을 하나의 장면으로 연결하다.",
+    "body": "국제어학원의 하와이 프로그램 포스터 두 개를 하나로 합쳐 디자인한 실무 작업입니다. 야자수와 바다, 가천 하와이 센터를 일러스트로 표현했습니다.",
+    "image": "2019/hawaii-gachon-cover",
+    "sections": [
+      [
+        "서로 다른 프로그램의 안내를 함께",
+        "두 프로그램의 정보를 나란히 읽을 수 있도록 구성하면서 하나의 시각적 주제로 연결했습니다.",
+        null,
+        null
+      ],
+      [
+        "하와이의 장소성을 표현하다",
+        "야자수와 바다, 현지 센터를 통해 프로그램이 진행되는 장소의 분위기를 전달했습니다.",
+        null,
+        null
+      ]
+    ],
+    "spec": [
+      [
+        "작업 유형",
+        "실무 프로그램 포스터"
+      ],
+      [
+        "기여도",
+        "디자인 100%"
+      ],
+      [
+        "서체",
+        "Tmon 몬소리체 · 나눔스퀘어"
+      ]
+    ],
+    "collection": "2019",
+    "sourcePages": [
+      14
+    ],
+    "kind": "business",
+    "thumb": "thumbs/hawaii-gachon",
+    "portrait": false
+  },
+  {
+    "id": "english-goldenbell",
+    "title": "영어 골든벨 9·10회",
+    "cat": "visual",
+    "sub": "가천대학교 국제어학원 · 행사 포스터",
+    "year": "2019",
+    "period": "2019.04",
+    "role": "디자인 100%",
+    "desc": "퀴즈대회를 알리는 골든벨의 이미지.",
+    "body": "국제어학원에서 진행한 제9회·제10회 영어 골든벨 퀴즈대회 홍보 포스터입니다. 골든벨을 상징하는 종을 활용해 행사 포스터를 디자인했습니다.",
+    "image": "2019/goldenbell-cover",
+    "sections": [
+      [
+        "행사의 이름을 시각적 상징으로",
+        "대회의 이름을 나타내는 종을 중심으로 행사 안내를 구성했습니다.",
+        "2019/goldenbell-poster-9",
+        null
+      ],
+      [
+        "회차별 행사 안내",
+        "제9회와 제10회 행사의 포스터를 각각 제작했습니다.",
+        null,
+        null
+      ]
+    ],
+    "spec": [
+      [
+        "작업 유형",
+        "실무 행사 홍보 포스터"
+      ],
+      [
+        "기여도",
+        "디자인 100%"
+      ]
+    ],
+    "collection": "2019",
+    "sourcePages": [
+      15
+    ],
+    "kind": "business",
+    "thumb": "thumbs/english-goldenbell",
+    "portrait": true
+  },
+  {
+    "id": "bongousse",
+    "title": "봉구스 밥버거 BI",
+    "cat": "personal",
+    "sub": "BI 리디자인 · 브랜드 매뉴얼",
+    "year": "2015",
+    "period": "2015.07–12",
+    "role": "디자인 100%",
+    "desc": "맛있는 한입거리라는 의미를 브랜드로.",
+    "body": "봉구스 밥버거의 BI를 리디자인하고 브랜드 매뉴얼을 제작한 대학 프로젝트입니다. 밥버거를 한입에 먹는 사람을 심벌로 표현해 브랜드 이름의 의미를 전달했습니다.",
+    "image": "2019/bongousse-cover",
+    "sections": [
+      [
+        "브랜드의 의미를 심벌에 담다",
+        "맛있는 한입거리라는 이름의 의미와 원조 밥버거의 맛을 연결하는 방향으로 심벌을 디자인했습니다.",
+        [
+          "2019/bongousse-sketch",
+          "2019/bongousse-card"
+        ],
+        null
+      ],
+      [
+        "Basic System",
+        "브랜드 마크, 한·영 로고타입, 전용 색상, 시그니처, 사용 금지·최소 공간 규정, 주소 배열과 전용 서체를 매뉴얼로 정리했습니다.",
+        "2019/bongousse-manual-cover",
+        null
+      ],
+      [
+        "Application System · Advertisement",
+        "그래픽 모티브, 명함, 스티커, 캐리어 백, 포장 용기, 유니폼, 냉동차, 간판과 마스코트, 리뉴얼 광고 포스터로 브랜드를 전개했습니다.",
+        [
+          "2019/bongousse-manual-01",
+          "2019/bongousse-manual-02",
+          "2019/bongousse-manual-03",
+          "2019/bongousse-manual-04",
+          "2019/bongousse-manual-05",
+          "2019/bongousse-manual-06",
+          "2019/bongousse-manual-07",
+          "2019/bongousse-manual-08",
+          "2019/bongousse-manual-09",
+          "2019/bongousse-manual-10",
+          "2019/bongousse-manual-11"
+        ],
+        null
+      ]
+    ],
+    "spec": [
+      [
+        "작업 유형",
+        "대학 프로젝트 · BI 리디자인"
+      ],
+      [
+        "기여도",
+        "디자인 100%"
+      ],
+      [
+        "구성",
+        "Basic System · Application System · Advertisement"
+      ]
+    ],
+    "collection": "2019",
+    "sourcePages": [
+      16,
+      17
+    ],
+    "kind": "university",
+    "thumb": "thumbs/bongousse",
+    "portrait": false
   },
   {
     "id": "honeybomb",
     "title": "Honey Bomb",
     "sub": "캐릭터 브랜드 · 대학 프로젝트",
     "cat": "personal",
-    "image": "honeybomb",
+    "image": "2019/honeybomb-cover",
     "year": "2015",
     "role": "브랜드·캐릭터 디자인 100%",
     "period": "2015.07 — 12",
@@ -972,8 +1443,18 @@ const projects = [
         "행복을 전하는 캐릭터와 장면",
         "캐릭터가 함께 머물고 여행하는 장면을 일러스트로 제작했습니다. 색상과 캐릭터의 표정·동작으로 브랜드가 전하려는 즐거움을 표현했습니다.",
         [
-          "cases/honey-characters",
-          "cases/honey-travel"
+          "2019/honey-illustration-00",
+          "2019/honey-illustration-01",
+          "2019/honey-illustration-02",
+          "2019/honey-illustration-03",
+          "2019/honey-illustration-04",
+          "2019/honey-illustration-05",
+          "2019/honey-illustration-06",
+          "2019/honey-illustration-07",
+          "2019/honey-illustration-08",
+          "2019/honey-illustration-09",
+          "2019/honey-illustration-10",
+          "2019/honey-illustration-11"
         ],
         null
       ],
@@ -981,9 +1462,14 @@ const projects = [
         "일러스트를 일상에서 사용하는 상품으로",
         "캐릭터 이미지를 캔버스백·달력·쿠션·인형·파우치·휴대폰 거치대·방향제로 확장했습니다. 평면 일러스트가 제품의 크기와 사용 방식에 맞게 보이도록 응용했습니다.",
         [
-          "cases/honey-bags",
-          "cases/honey-calendar",
-          "cases/honey-plush"
+          "2019/honey-goods-00",
+          "2019/honey-goods-01",
+          "2019/honey-goods-02",
+          "2019/honey-goods-03",
+          "2019/honey-goods-04",
+          "2019/honey-goods-05",
+          "2019/honey-goods-06",
+          "2019/honey-goods-07"
         ],
         null
       ]
@@ -1005,6 +1491,215 @@ const projects = [
         "상품",
         "캔버스백 · 달력 · 쿠션 · 인형 · 파우치 · 거치대 · 방향제"
       ]
-    ]
+    ],
+    "collection": "2019",
+    "sourcePages": [
+      18,
+      19,
+      20
+    ],
+    "kind": "university",
+    "thumb": "thumbs/honeybomb",
+    "portrait": false
+  },
+  {
+    "id": "dodo",
+    "title": "DODO",
+    "cat": "personal",
+    "sub": "멸종 동식물 · 패턴 및 휴대폰 케이스",
+    "year": "2014",
+    "period": "2014.03–06",
+    "role": "디자인 100%",
+    "desc": "사라지는 동식물을 일상의 패턴으로.",
+    "body": "인간에 의해 멸종하거나 위기에 놓인 동식물을 주제로 한 대학 프로젝트입니다. 도도새와 바오밥나무, 용혈수, 올레미 소나무를 패턴으로 만들어 휴대폰 케이스에 적용했습니다.",
+    "image": "2019/dodo-cover",
+    "sections": [
+      [
+        "멸종 동식물에서 출발한 패턴",
+        "빠르게 멸종한 도도새와 원문에서 선정한 식물을 일러스트의 소재로 삼았습니다.",
+        null,
+        null
+      ],
+      [
+        "휴대폰 케이스로 전개하다",
+        "동식물의 형태를 반복 패턴과 장면으로 구성해 케이스 디자인으로 제작했습니다.",
+        [
+          "2019/dodo-case-a",
+          "2019/dodo-case-b"
+        ],
+        null
+      ]
+    ],
+    "spec": [
+      [
+        "작업 유형",
+        "대학 프로젝트 · 캐릭터/패턴"
+      ],
+      [
+        "기여도",
+        "디자인 100%"
+      ],
+      [
+        "결과물",
+        "휴대폰 케이스 디자인"
+      ]
+    ],
+    "collection": "2019",
+    "sourcePages": [
+      21
+    ],
+    "kind": "university",
+    "thumb": "thumbs/dodo",
+    "portrait": true
+  },
+  {
+    "id": "halla",
+    "title": "Halla",
+    "cat": "personal",
+    "sub": "제주도 캐릭터 공모전",
+    "year": "2016",
+    "period": "2016.05",
+    "role": "디자인 100%",
+    "desc": "현무암과 흑돼지로 표현한 따뜻한 제주.",
+    "body": "제주도의 현무암과 흑돼지를 결합해 제작한 캐릭터 디자인입니다. 머리의 이끼로 제주 섬을 나타내고, 부드러운 곡선으로 편안하고 푸근한 인상을 표현했습니다.",
+    "image": "2019/halla-cover",
+    "sections": [
+      [
+        "제주의 요소를 하나의 캐릭터로",
+        "현무암의 형태와 흑돼지의 특징을 결합하고 이끼를 머리에 표현했습니다.",
+        "2019/halla-poster",
+        null
+      ],
+      [
+        "캐릭터 응용 일러스트",
+        "캐릭터의 성격과 장면을 응용 일러스트로 전개했습니다.",
+        [
+          "2019/halla-illustration-a",
+          "2019/halla-illustration-b"
+        ],
+        null
+      ]
+    ],
+    "spec": [
+      [
+        "작업 유형",
+        "개인 캐릭터 공모전 작업"
+      ],
+      [
+        "기여도",
+        "디자인 100%"
+      ]
+    ],
+    "collection": "2019",
+    "sourcePages": [
+      22,
+      23
+    ],
+    "kind": "personal",
+    "thumb": "thumbs/halla",
+    "portrait": false
+  },
+  {
+    "id": "mistertime",
+    "title": "Rainbow trip · MR.TIME",
+    "cat": "personal",
+    "sub": "스마트워치 앱 · 배너 광고",
+    "year": "2018",
+    "period": "2018.03",
+    "role": "디자인 100%",
+    "desc": "시계를 보는 순간, 일상에서 여행으로.",
+    "body": "스마트워치 인터페이스 제작 앱 MR.TIME의 개인 광고 작업입니다. 애플워치를 비행기의 창문처럼 표현해, 일상에 생기를 더하고 원하는 화면을 디자인한다는 의미를 담았습니다.",
+    "image": "2019/mistertime-cover",
+    "sections": [
+      [
+        "시계 화면을 여행의 창문으로",
+        "항상 지니고 다니는 시계를 창문처럼 바라보는 시각적 비유로 광고를 구성했습니다.",
+        null,
+        null
+      ],
+      [
+        "하나의 컨셉을 여러 장면으로",
+        "다양한 풍경과 색상의 화면을 연속된 배너 장면으로 제작했습니다.",
+        [
+          "2019/mistertime-scene-01",
+          "2019/mistertime-scene-02",
+          "2019/mistertime-scene-03",
+          "2019/mistertime-scene-04",
+          "2019/mistertime-scene-05",
+          "2019/mistertime-scene-06",
+          "2019/mistertime-scene-07",
+          "2019/mistertime-scene-08"
+        ],
+        null
+      ]
+    ],
+    "spec": [
+      [
+        "작업 유형",
+        "개인 배너 광고"
+      ],
+      [
+        "기여도",
+        "디자인 100%"
+      ],
+      [
+        "서체",
+        "Futura Lt BT · Sandoll Gothic Neo"
+      ]
+    ],
+    "collection": "2019",
+    "sourcePages": [
+      24
+    ],
+    "kind": "personal",
+    "thumb": "thumbs/mistertime",
+    "portrait": false
+  },
+  {
+    "id": "locknlock",
+    "title": "Lock&Lock 매거진 광고",
+    "cat": "personal",
+    "sub": "지면을 넘기는 인터랙션 · 광고",
+    "year": "2014",
+    "period": "2014.03–04",
+    "role": "아이디어 100% · 디자인 100%",
+    "desc": "페이지를 넘기면 반찬이 용기 안으로.",
+    "body": "식탁 위 반찬을 그대로 보관한다는 메시지를 지면의 동작으로 표현한 대학 광고 프로젝트입니다. OHP 필름에 인쇄한 반찬이 페이지를 넘길 때 용기에 맞춰 들어가도록 구성했습니다.",
+    "image": "2019/locknlock-cover",
+    "sections": [
+      [
+        "제품의 메시지를 지면의 행동으로",
+        "식탁 위 반찬과 보관 용기를 연결해 제품의 쓰임을 전달하고자 했습니다.",
+        null,
+        null
+      ],
+      [
+        "OHP 필름을 넘기는 경험",
+        "투명한 필름을 넘기면서 반찬이 용기 안으로 들어가는 장면이 만들어지도록 디자인했습니다.",
+        "2019/locknlock-page-turn",
+        null
+      ]
+    ],
+    "spec": [
+      [
+        "작업 유형",
+        "대학 프로젝트 · 매거진 광고"
+      ],
+      [
+        "기여도",
+        "아이디어 100% · 디자인 100%"
+      ],
+      [
+        "제작 방식",
+        "OHP 필름 인쇄 · 페이지 넘김"
+      ]
+    ],
+    "collection": "2019",
+    "sourcePages": [
+      25
+    ],
+    "kind": "university",
+    "thumb": "thumbs/locknlock",
+    "portrait": false
   }
 ];

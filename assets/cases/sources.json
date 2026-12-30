@@ -1,72 +1,104 @@
 [
   {
     "asset": "cases/neo-prototype",
-    "source": "Original Figma screen; node mapping in work/detail-downloads.json",
+    "source": "1271:13147",
     "crop": null,
     "size": [
+      2886,
+      1624
+    ],
+    "previousSize": [
       962,
       542
     ]
   },
   {
     "asset": "cases/routine-explore",
-    "source": "Original Figma screen; node mapping in work/detail-downloads.json",
+    "source": "1271:14917",
     "crop": null,
     "size": [
+      2571,
+      1447
+    ],
+    "previousSize": [
       857,
       483
     ]
   },
   {
     "asset": "cases/routine-editor",
-    "source": "Original Figma screen; node mapping in work/detail-downloads.json",
+    "source": "1272:17240",
     "crop": null,
     "size": [
+      2604,
+      1463
+    ],
+    "previousSize": [
       868,
       488
     ]
   },
   {
     "asset": "cases/ai-screen",
-    "source": "Original Figma screen; node mapping in work/detail-downloads.json",
+    "source": "1071:11518",
     "crop": null,
     "size": [
+      3057,
+      1719
+    ],
+    "previousSize": [
       1019,
       573
     ]
   },
   {
     "asset": "cases/driving-analysis",
-    "source": "Original Figma screen; node mapping in work/detail-downloads.json",
+    "source": "527:14606",
     "crop": null,
     "size": [
-      1825,
-      421
+      3200,
+      738
+    ],
+    "previousSize": [
+      1800,
+      415
     ]
   },
   {
     "asset": "cases/driving-journal",
-    "source": "Original Figma screen; node mapping in work/detail-downloads.json",
+    "source": "527:14994",
     "crop": null,
     "size": [
+      3200,
+      1124
+    ],
+    "previousSize": [
       1199,
       421
     ]
   },
   {
     "asset": "cases/avtovaz-detail",
-    "source": "Original Figma screen; node mapping in work/detail-downloads.json",
+    "source": "1301:51364",
     "crop": null,
     "size": [
+      3200,
+      2026
+    ],
+    "previousSize": [
       1098,
       695
     ]
   },
   {
     "asset": "cases/bigbox-flow",
-    "source": "Original Figma screen; node mapping in work/detail-downloads.json",
+    "source": "1301:51715",
     "crop": null,
     "size": [
+      3200,
+      2069
+    ],
+    "previousSize": [
       1435,
       928
     ]
@@ -82,7 +114,7 @@
   },
   {
     "asset": "cases/driving-badges",
-    "source": "2026 Figma 527:15133",
+    "source": "527:15133",
     "crop": [
       170,
       205,
@@ -90,13 +122,17 @@
       925
     ],
     "size": [
+      3200,
+      1468
+    ],
+    "previousSize": [
       1570,
       720
     ]
   },
   {
     "asset": "cases/mahindra-wide-flow",
-    "source": "2023 Figma 1301:51665 / 1301:51672",
+    "source": "1301:51666",
     "crop": [
       660,
       100,
@@ -104,13 +140,17 @@
       1000
     ],
     "size": [
+      3200,
+      2304
+    ],
+    "previousSize": [
       1250,
       900
     ]
   },
   {
     "asset": "cases/mahindra-wide-apps",
-    "source": "2023 Figma 1301:51665 / 1301:51672",
+    "source": "1301:51673",
     "crop": [
       660,
       100,
@@ -118,6 +158,10 @@
       1000
     ],
     "size": [
+      3200,
+      2304
+    ],
+    "previousSize": [
       1250,
       900
     ]
@@ -222,7 +266,7 @@
   },
   {
     "asset": "cases/cluster-layout",
-    "source": "User 2026 portfolio PDF, page 27; UI region only",
+    "source": "527:13771",
     "crop": [
       230,
       330,
@@ -230,13 +274,17 @@
       970
     ],
     "size": [
+      3200,
+      1412
+    ],
+    "previousSize": [
       1450,
       640
     ]
   },
   {
     "asset": "cases/cluster-icons",
-    "source": "User 2026 portfolio PDF, page 28; UI region only",
+    "source": "527:13881",
     "crop": [
       155,
       255,
@@ -244,8 +292,12 @@
       1000
     ],
     "size": [
-      1610,
-      745
+      3200,
+      1350
+    ],
+    "previousSize": [
+      1613,
+      680
     ]
   },
   {
@@ -264,43 +316,59 @@
   },
   {
     "asset": "cases/cluster-gauge",
-    "source": "User 2026 portfolio PDF, page 32; UI region only",
+    "source": "527:14158",
     "crop": null,
     "size": [
+      3200,
+      1530
+    ],
+    "previousSize": [
       1920,
-      1080
+      918
     ]
   },
   {
     "asset": "cases/cluster-adas",
-    "source": "User 2026 portfolio PDF, page 33; UI region only",
+    "source": "527:14183",
     "crop": null,
     "size": [
+      3200,
+      1530
+    ],
+    "previousSize": [
       1920,
-      1080
+      918
     ]
   },
   {
     "asset": "cases/cluster-dark",
-    "source": "User 2026 portfolio PDF, page 35; UI region only",
+    "source": "527:15296",
     "crop": null,
     "size": [
-      1920,
-      1080
+      3200,
+      1800
+    ],
+    "previousSize": [
+      1800,
+      1013
     ]
   },
   {
     "asset": "cases/cluster-driving",
-    "source": "User 2026 portfolio PDF, page 40; UI region only",
+    "source": "527:15375",
     "crop": null,
     "size": [
-      1920,
-      1080
+      3200,
+      1798
+    ],
+    "previousSize": [
+      1800,
+      1013
     ]
   },
   {
     "asset": "cases/react-home",
-    "source": "User 2026 portfolio PDF, page 43; UI region only",
+    "source": "527:13186",
     "crop": [
       690,
       335,
@@ -308,13 +376,17 @@
       1005
     ],
     "size": [
+      3200,
+      1923
+    ],
+    "previousSize": [
       1115,
       670
     ]
   },
   {
     "asset": "cases/react-media",
-    "source": "User 2026 portfolio PDF, page 44; UI region only",
+    "source": "527:13439",
     "crop": [
       710,
       60,
@@ -322,13 +394,17 @@
       1015
     ],
     "size": [
+      3200,
+      2729
+    ],
+    "previousSize": [
       1120,
       955
     ]
   },
   {
     "asset": "cases/react-features",
-    "source": "User 2026 portfolio PDF, page 45; UI region only",
+    "source": "527:13452",
     "crop": [
       700,
       95,
@@ -336,13 +412,17 @@
       1010
     ],
     "size": [
+      3200,
+      2591
+    ],
+    "previousSize": [
       1130,
       915
     ]
   },
   {
     "asset": "cases/react-tbt",
-    "source": "User 2026 portfolio PDF, page 46; UI region only",
+    "source": "527:13462",
     "crop": [
       140,
       270,
@@ -350,13 +430,17 @@
       1010
     ],
     "size": [
+      3200,
+      1444
+    ],
+    "previousSize": [
       1640,
       740
     ]
   },
   {
     "asset": "cases/cradle-home",
-    "source": "User 2026 portfolio PDF, page 49; UI region only",
+    "source": "527:13027",
     "crop": [
       715,
       160,
@@ -364,13 +448,17 @@
       505
     ],
     "size": [
+      2115,
+      1035
+    ],
+    "previousSize": [
       705,
       345
     ]
   },
   {
     "asset": "cases/cradle-navigation",
-    "source": "User 2026 portfolio PDF, page 49; UI region only",
+    "source": "527:13027",
     "crop": [
       1030,
       592,
@@ -378,13 +466,17 @@
       943
     ],
     "size": [
+      2085,
+      1053
+    ],
+    "previousSize": [
       695,
       351
     ]
   },
   {
     "asset": "cases/cradle-phone",
-    "source": "User 2026 portfolio PDF, page 50; UI region only",
+    "source": "527:13035",
     "crop": [
       700,
       190,
@@ -392,13 +484,17 @@
       1000
     ],
     "size": [
+      3200,
+      2274
+    ],
+    "previousSize": [
       1140,
       810
     ]
   },
   {
     "asset": "cases/cradle-settings",
-    "source": "User 2026 portfolio PDF, page 51; UI region only",
+    "source": "527:13041",
     "crop": [
       690,
       180,
@@ -406,143 +502,231 @@
       995
     ],
     "size": [
+      3200,
+      2248
+    ],
+    "previousSize": [
       1160,
       815
     ]
   },
   {
     "asset": "cases/kiosk-menu",
-    "source": "User 2019 portfolio PDF page 4, embedded image 3",
+    "source": "2019 original embedded image",
     "crop": null,
     "size": [
       1177,
       2060
+    ],
+    "previousSize": [
+      1028,
+      1800
     ]
   },
   {
     "asset": "cases/kiosk-guide",
-    "source": "User 2019 portfolio PDF page 4, embedded image 4",
+    "source": "2019 original embedded image",
     "crop": null,
     "size": [
       1200,
       2060
+    ],
+    "previousSize": [
+      1049,
+      1800
     ]
   },
   {
     "asset": "cases/kiosk-size",
-    "source": "User 2019 portfolio PDF page 4, embedded image 1",
+    "source": "2019 original embedded image",
     "crop": null,
     "size": [
       1200,
       2060
+    ],
+    "previousSize": [
+      1049,
+      1800
     ]
   },
   {
     "asset": "cases/kiosk-pay",
-    "source": "User 2019 portfolio PDF page 5, embedded image 0",
+    "source": "2019 original embedded image",
     "crop": null,
     "size": [
+      760,
+      1583
+    ],
+    "previousSize": [
       760,
       1583
     ]
   },
   {
     "asset": "cases/kiosk-payment-options",
-    "source": "User 2019 portfolio PDF page 5, embedded image 1",
+    "source": "2019 original embedded image",
     "crop": null,
     "size": [
       1200,
       2060
+    ],
+    "previousSize": [
+      1049,
+      1800
     ]
   },
   {
     "asset": "cases/kiosk-order-summary",
-    "source": "User 2019 portfolio PDF page 5, embedded image 3",
+    "source": "2019 original embedded image",
     "crop": null,
     "size": [
       1200,
       2060
+    ],
+    "previousSize": [
+      1049,
+      1800
     ]
   },
   {
     "asset": "cases/petchew-product",
-    "source": "User 2019 portfolio PDF page 6, embedded image 0",
+    "source": "2019 original embedded image",
     "crop": null,
     "size": [
       1905,
       1072
+    ],
+    "previousSize": [
+      1800,
+      1013
     ]
   },
   {
     "asset": "cases/petchew-flow",
-    "source": "User 2019 portfolio PDF page 7, embedded image 0",
+    "source": "2019 original embedded image",
     "crop": null,
     "size": [
+      760,
+      570
+    ],
+    "previousSize": [
       760,
       570
     ]
   },
   {
     "asset": "cases/petchew-journey",
-    "source": "User 2019 portfolio PDF page 7, embedded image 2",
+    "source": "2019 original embedded image",
     "crop": null,
     "size": [
+      775,
+      581
+    ],
+    "previousSize": [
       775,
       581
     ]
   },
   {
     "asset": "cases/petchew-prototype",
-    "source": "User 2019 portfolio PDF page 7, embedded image 5",
+    "source": "2019 original embedded image",
     "crop": null,
     "size": [
+      760,
+      570
+    ],
+    "previousSize": [
       760,
       570
     ]
   },
   {
     "asset": "cases/honey-characters",
-    "source": "User 2019 portfolio PDF page 19, embedded image 0",
+    "source": "2019 original embedded image",
     "crop": null,
     "size": [
+      1172,
+      751
+    ],
+    "previousSize": [
       1172,
       751
     ]
   },
   {
     "asset": "cases/honey-travel",
-    "source": "User 2019 portfolio PDF page 19, embedded image 5",
+    "source": "2019 original embedded image",
     "crop": null,
     "size": [
+      1172,
+      751
+    ],
+    "previousSize": [
       1172,
       751
     ]
   },
   {
     "asset": "cases/honey-bags",
-    "source": "User 2019 portfolio PDF page 20, embedded image 0",
+    "source": "2019 original embedded image",
     "crop": null,
     "size": [
-      3519,
-      2176
+      3200,
+      1979
+    ],
+    "previousSize": [
+      1800,
+      1113
     ]
   },
   {
     "asset": "cases/honey-calendar",
-    "source": "User 2019 portfolio PDF page 20, embedded image 1",
+    "source": "2019 original embedded image",
     "crop": null,
     "size": [
+      800,
+      621
+    ],
+    "previousSize": [
       800,
       621
     ]
   },
   {
     "asset": "cases/honey-plush",
-    "source": "User 2019 portfolio PDF page 20, embedded image 5",
+    "source": "2019 original embedded image",
     "crop": null,
     "size": [
       2177,
       878
+    ],
+    "previousSize": [
+      1800,
+      726
     ]
+  },
+  {
+    "asset": "cases/driving-badge-ui",
+    "size": [
+      2247,
+      1263
+    ],
+    "source": "527:14606"
+  },
+  {
+    "asset": "cases/driving-journal-ui",
+    "size": [
+      2244,
+      1263
+    ],
+    "source": "527:14606"
+  },
+  {
+    "asset": "cases/driving-reward-ui",
+    "size": [
+      2247,
+      1263
+    ],
+    "source": "527:14994"
   }
 ]
